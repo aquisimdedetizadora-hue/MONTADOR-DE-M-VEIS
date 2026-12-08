@@ -1,0 +1,6 @@
+{
+  "name": "Gabriel Henrique | Montador de Móveis",
+  "description": "Montagem, desmontagem e instalação de móveis residenciais e comerciais em Matupá - MT e região. Qualidade, precisão e orçamento pelo WhatsApp.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
